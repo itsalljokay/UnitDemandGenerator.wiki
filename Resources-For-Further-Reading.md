@@ -1,0 +1,1 @@
+MSTP Pamplet 5-0.3 MAFTF [Planner's Reference Manual](https://www.scribd.com/document/280649788/MSTP-Pamphlet-5-0-3-200104-MAGTF-Planner-s-Reference-Manual-194#)
